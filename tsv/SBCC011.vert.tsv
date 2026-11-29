@@ -285,9 +285,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 77-1	PSB121	77	1	sai::	sai	_	_	_	_	_	linguistic	_	_	_	_	2x2	_	_	_
 77-2	PSB121	77	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 77-3	PSB121	77	3	so	so	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-77-4	PSB121	77	4	>come	come	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-77-5	PSB121	77	5	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-77-6	PSB121	77	6	chiamano<	chiamano	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-8(0)	_	_
+77-4	PSB121	77	4	>come	come	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+77-5	PSB121	77	5	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+77-6	PSB121	77	6	chiamano<	chiamano	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-8	_	_
 77-7	PSB121	77	7	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 77-8	PSB121	77	8	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 77-9	PSB121	77	9	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1075,8 +1075,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 299-3	PSB122	299	3	scritto	scritto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 299-4	PSB122	299	4	niente	niente	_	_	_	_	_	linguistic	_	_	_	End=631.88	_	_	_	_
 300-0	PSB121	300	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=631.92|End=632.45	_	_	_	_
-301-0	PSB121	301	0	<non	non	_	_	_	_	_	linguistic	_	_	_	Begin=634.25	_	Slow=0-3(0)	_	_
-301-1	PSB121	301	1	capisco>	capisco	_	_	_	_	_	linguistic	_	_	_	End=636.06	_	Slow=0-7(0)	_	_
+301-0	PSB121	301	0	<non	non	_	_	_	_	_	linguistic	_	_	_	Begin=634.25	_	Slow=0-3	_	_
+301-1	PSB121	301	1	capisco>	capisco	_	_	_	_	_	linguistic	_	_	_	End=636.06	_	Slow=0-7	_	_
 302-0	PSB122	302	0	xx	xx	_	_	_	_	_	unknown	_	_	PauseAfter=Yes|Syllables=2	Begin=636.21	_	_	_	_
 302-1	PSB122	302	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 302-2	PSB122	302	2	x[xxx]	xxxx	_	_	_	_	_	unknown	_	_	Syllables=4	End=638.33	_	_	_	1-4(18)

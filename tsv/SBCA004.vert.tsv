@@ -922,8 +922,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 96-12	PSB100	96	12	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 96-13	PSB100	96	13	genere	genere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 96-14	PSB100	96	14	hai	hai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-96-15	PSB100	96	15	<pienamente	pienamente	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-10(0)	_	_
-96-16	PSB100	96	16	ragione>	ragione	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-7(0)	_	_
+96-15	PSB100	96	15	<pienamente	pienamente	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-10	_	_
+96-16	PSB100	96	16	ragione>	ragione	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-7	_	_
 96-17	PSB100	96	17	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 96-18	PSB100	96	18	dirmi	dirmi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 96-19	PSB100	96	19	okay	okay	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
@@ -4065,9 +4065,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 492-0	PSB099	492	0	[è	è	_	_	_	_	_	linguistic	_	_	_	Begin=1261.62	_	_	_	0-1(155)
 492-1	PSB099	492	1	tutta	tutta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(155)
 492-2	PSB099	492	2	dolcettina]	dolcettina	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-10(155)
-492-3	PSB099	492	3	>bla	bla	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
-492-4	PSB099	492	4	bla	bla	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
-492-5	PSB099	492	5	bla<	bla	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
+492-3	PSB099	492	3	>bla	bla	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
+492-4	PSB099	492	4	bla	bla	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
+492-5	PSB099	492	5	bla<	bla	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
 492-6	PSB099	492	6	okay	okay	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 492-7	PSB099	492	7	però	però	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 492-8	PSB099	492	8	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

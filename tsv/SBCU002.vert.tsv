@@ -938,11 +938,11 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 211-1	PSB087	211	1	a]	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(51)
 211-2	PSB087	211	2	me:	me	_	_	_	_	_	linguistic	_	_	_	End=351.632	1x1	_	_	_
 212-0	PSB088	212	0	e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=351.889	0x2	_	_	_
-212-1	PSB088	212	1	[>du	du	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	0-2(52)
-212-2	PSB088	212	2	du	du	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	0-2(52)
-212-3	PSB088	212	3	du	du	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	0-2(52)
-212-4	PSB088	212	4	du	du	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	0-2(52)
-212-5	PSB088	212	5	du<	du	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	0-2(52)
+212-1	PSB088	212	1	[>du	du	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	0-2(52)
+212-2	PSB088	212	2	du	du	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	0-2(52)
+212-3	PSB088	212	3	du	du	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	0-2(52)
+212-4	PSB088	212	4	du	du	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	0-2(52)
+212-5	PSB088	212	5	du<	du	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	0-2(52)
 212-6	PSB088	212	6	così	così	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(52)
 212-7	PSB088	212	7	così	così	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(52)
 212-8	PSB088	212	8	così	così	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(52)
@@ -1031,7 +1031,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 226-0	PSB088	226	0	sempre::	sempre	_	_	_	_	_	linguistic	_	_	_	Begin=370.551	5x2	_	_	_
 226-1	PSB088	226	1	[libri]	libri	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	0-5(59)
 226-2	PSB088	226	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-226-3	PSB088	226	3	<russo>	russo	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Slow=0-5(0)	_	_
+226-3	PSB088	226	3	<russo>	russo	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Slow=0-5	_	_
 226-4	PSB088	226	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 226-5	PSB088	226	5	lingua	lingua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 226-6	PSB088	226	6	russa	russa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1327,9 +1327,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 287-0	PSB005	287	0	vabbè	vabbè	_	_	_	_	_	linguistic	_	_	_	Begin=445.999|End=446.558	_	_	_	_
 288-0	PSB005	288	0	presente	presente	_	_	_	_	_	linguistic	_	_	_	Begin=446.779	_	_	_	_
 288-1	PSB005	288	1	[storico]	storico	_	_	_	_	_	linguistic	_	_	_	End=447.837	_	_	_	0-7(85)
-289-0	PSB088	289	0	[>no	no	_	_	_	_	_	linguistic	_	_	_	Begin=447.234	_	Fast=0-2(0)	_	0-2(85)
-289-1	PSB088	289	1	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	0-2(85)
-289-2	PSB088	289	2	no<]	no	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	0-2(85)
+289-0	PSB088	289	0	[>no	no	_	_	_	_	_	linguistic	_	_	_	Begin=447.234	_	Fast=0-2	_	0-2(85)
+289-1	PSB088	289	1	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	0-2(85)
+289-2	PSB088	289	2	no<]	no	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	0-2(85)
 289-3	PSB088	289	3	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 289-4	PSB088	289	4	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 289-5	PSB088	289	5	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2309,7 +2309,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 500-0	PSB088	500	0	come	come	_	_	_	_	_	linguistic	_	_	_	Begin=779.162	_	_	_	_
 500-1	PSB088	500	1	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 500-2	PSB088	500	2	fa	fa	_	_	_	_	_	linguistic	_	_	_	End=779.875	_	_	_	_
-501-0	PSB088	501	0	[>sincerame-sincerame<	sincerame-sincerame	_	_	_	_	_	linguistic	_	_	_	Begin=781.61	_	Fast=0-19(0)	_	0-19(143)
+501-0	PSB088	501	0	[>sincerame-sincerame<	sincerame-sincerame	_	_	_	_	_	linguistic	_	_	_	Begin=781.61	_	Fast=0-19	_	0-19(143)
 501-1	PSB088	501	1	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(143)
 501-2	PSB088	501	2	e:h]	eh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	0-2(143)
 501-3	PSB088	501	3	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2767,8 +2767,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 618-10	PSB088	618	10	ridò	ridò	_	_	_	_	_	linguistic	_	_	_	End=973.25	_	_	_	_
 619-0	PSB088	619	0	telefono	telefono	_	_	_	_	_	linguistic	_	_	_	Begin=973.687	_	_	_	_
 619-1	PSB088	619	1	[nuo]vo	nuovo	_	_	_	_	_	linguistic	_	_	_	End=974.694	_	_	_	0-3(164)
-620-0	PSB005	620	0	[>sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=974.088	_	Fast=0-2(0)	_	0-2(164)
-620-1	PSB005	620	1	sì<]	sì	_	_	_	_	_	linguistic	_	_	_	End=974.544	_	Fast=0-2(0)	_	0-2(164)
+620-0	PSB005	620	0	[>sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=974.088	_	Fast=0-2	_	0-2(164)
+620-1	PSB005	620	1	sì<]	sì	_	_	_	_	_	linguistic	_	_	_	End=974.544	_	Fast=0-2	_	0-2(164)
 621-0	PSB005	621	0	certo	certo	_	_	_	_	_	linguistic	_	_	_	Begin=974.723|End=975.311	_	_	_	_
 622-0	PSB088	622	0	allora	allora	_	_	_	_	_	linguistic	_	_	_	Begin=976.142|End=976.635	_	_	_	_
 623-0	PSB088	623	0	quali	quali	_	_	_	_	_	linguistic	_	_	_	Begin=976.89	_	_	_	_
@@ -3608,7 +3608,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 815-0	PSB088	815	0	e:h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1272.588	0x1	_	_	_
 815-1	PSB088	815	1	fino	fino	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 815-2	PSB088	815	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-815-3	PSB088	815	3	<s:essan[to->]	sessanto-	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=1274.912	0x1	Slow=0-9(0)	_	6-9(217)
+815-3	PSB088	815	3	<s:essan[to->]	sessanto-	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=1274.912	0x1	Slow=0-9	_	6-9(217)
 816-0	PSB087	816	0	[vuoi	vuoi	_	_	_	_	_	linguistic	_	_	_	Begin=1274.287	_	_	_	0-4(217)
 816-1	PSB087	816	1	metter]ti	metterti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(217)
 816-2	PSB087	816	2	qui	qui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

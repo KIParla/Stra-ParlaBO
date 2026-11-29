@@ -329,7 +329,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 63-2	PSB005	63	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 63-3	PSB005	63	3	lontano?	lontano	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=126.656	_	_	_	_
 64-0	PSB079	64	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=126.851	_	_	_	_
-64-1	PSB079	64	1	<trenta>	trenta	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-6(0)	_	_
+64-1	PSB079	64	1	<trenta>	trenta	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-6	_	_
 64-2	PSB079	64	2	chilometri	chilometri	_	_	_	_	_	linguistic	_	_	_	End=128.474	_	_	_	_
 65-0	PSB005	65	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=128.697	_	_	_	_
 65-1	PSB005	65	1	abbasta[nza	abbastanza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	7-10(14)
@@ -2801,7 +2801,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 649-7	PSB005	649	7	stata	stata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(172)
 649-8	PSB005	649	8	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(172)
 649-9	PSB005	649	9	sì]	sì	_	_	_	_	_	linguistic	_	_	_	End=1021.468	_	_	_	0-2(172)
-650-0	PSB079	650	0	[<bellissima>	bellissima	_	_	_	_	_	linguistic	_	_	_	Begin=1020.143	_	Slow=0-10(0)	_	0-10(172)
+650-0	PSB079	650	0	[<bellissima>	bellissima	_	_	_	_	_	linguistic	_	_	_	Begin=1020.143	_	Slow=0-10	_	0-10(172)
 650-1	PSB079	650	1	ma::]	ma	_	_	_	_	_	linguistic	_	_	_	_	1x2	_	_	0-2(172)
 650-2	PSB079	650	2	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 650-3	PSB079	650	3	dispiace	dispiace	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

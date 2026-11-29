@@ -321,10 +321,10 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 69-16	PSB125	69	16	insomma::	insomma	_	_	_	_	_	linguistic	_	_	_	End=125.24	6x2	_	_	_
 70-0	PSB125	70	0	#haute	haute	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	PauseAfter=Yes	Begin=126.66	_	_	_	_
 70-1	PSB125	70	1	[(.)	(.)	_	_	_	_	_	shortpause	_	ContainsVariation=Yes	_	_	_	_	_	X(23)
-70-2	PSB125	70	2	>non	non	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	Fast=0-3(0)	_	0-3(23)
-70-3	PSB125	70	3	so	so	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	Fast=0-2(0)	_	0-2(23)
-70-4	PSB125	70	4	come	come	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	Fast=0-4(0)	_	0-4(23)
-70-5	PSB125	70	5	dire<	dire	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	Fast=0-4(0)	_	0-4(23)
+70-2	PSB125	70	2	>non	non	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	Fast=0-3	_	0-3(23)
+70-3	PSB125	70	3	so	so	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	Fast=0-2	_	0-2(23)
+70-4	PSB125	70	4	come	come	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	Fast=0-4	_	0-4(23)
+70-5	PSB125	70	5	dire<	dire	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	Fast=0-4	_	0-4(23)
 70-6	PSB125	70	6	#haute	haute	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	0-6(23)
 70-7	PSB125	70	7	#couture?	couture	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	Intonation=Rising	_	_	_	_	0-8(23)
 70-8	PSB125	70	8	di	di	_	_	_	_	_	linguistic	_	ContainsVariation=Yes	_	_	_	_	_	0-2(23)
@@ -1692,7 +1692,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 346-1	PSB125	346	1	avevamo	avevamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(84)
 346-2	PSB125	346	2	mangiato	mangiato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(84)
 346-3	PSB125	346	3	bene]	bene	_	_	_	_	_	linguistic	_	_	_	End=685.474	_	_	_	0-4(84)
-347-0	PSB125	347	0	[>avevamo<	avevamo	_	_	_	_	_	linguistic	_	_	_	Begin=685.88	_	Fast=0-7(0)	_	0-7(85)
+347-0	PSB125	347	0	[>avevamo<	avevamo	_	_	_	_	_	linguistic	_	_	_	Begin=685.88	_	Fast=0-7	_	0-7(85)
 347-1	PSB125	347	1	mangiato	mangiato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(85)
 347-2	PSB125	347	2	bene	bene	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(85)
 347-3	PSB125	347	3	stra	stra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(85)
@@ -1752,7 +1752,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 355-5	PSB125	355	5	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
 355-6	PSB125	355	6	eravamo	eravamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 355-7	PSB125	355	7	stra:	stra	_	_	_	_	_	linguistic	_	_	_	End=711.292	3x1	_	_	_
-356-0	PSB125	356	0	>avevamo<	avevamo	_	_	_	_	_	linguistic	_	_	_	Begin=711.36	_	Fast=0-7(0)	_	_
+356-0	PSB125	356	0	>avevamo<	avevamo	_	_	_	_	_	linguistic	_	_	_	Begin=711.36	_	Fast=0-7	_	_
 356-1	PSB125	356	1	mangiato	mangiato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 356-2	PSB125	356	2	troppo	troppo	_	_	_	_	_	linguistic	_	_	_	End=712.93	_	_	_	_
 357-0	PSB125	357	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=713.32	_	_	_	_
@@ -2038,7 +2038,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 413-20	PSB125	413	20	peggiorati	peggiorati	_	_	_	_	_	linguistic	_	_	_	End=826.272	_	_	_	_
 414-0	PSB126	414	0	[tu:tti]	tutti	_	_	_	_	_	linguistic	_	_	_	Begin=820.66|End=821.449	1x1	_	_	0-5(104)
 415-0	PSB125	415	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=826.93	_	_	_	_
-415-1	PSB125	415	1	<oggettivamente>	oggettivamente	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-14(0)	_	_
+415-1	PSB125	415	1	<oggettivamente>	oggettivamente	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-14	_	_
 415-2	PSB125	415	2	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 415-3	PSB125	415	3	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 415-4	PSB125	415	4	dicendo	dicendo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2157,7 +2157,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 446-4	PSB125	446	4	vero	vero	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 446-5	PSB125	446	5	sembrano	sembrano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 446-6	PSB125	446	6	tipo	tipo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-446-7	PSB125	446	7	<persiane>	persiane	_	_	_	_	_	linguistic	_	_	_	End=880.023	_	Slow=0-8(0)	_	_
+446-7	PSB125	446	7	<persiane>	persiane	_	_	_	_	_	linguistic	_	_	_	End=880.023	_	Slow=0-8	_	_
 447-0	PSB125	447	0	tipo:	tipo	_	_	_	_	_	linguistic	_	_	_	Begin=880.48|End=881.366	3x1	_	_	_
 448-0	PSB125	448	0	#_ mǝn	mǝn	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=881.5	_	_	_	_
 448-1	PSB125	448	1	s-suʕūdiyya	s-suʕūdiyya	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=883.01	_	_	_	_
@@ -2932,7 +2932,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 572-1	PSB126	572	1	esse[ri	esseri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	4-6(152)
 572-2	PSB126	572	2	umani	umani	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(152)
 572-3	PSB126	572	3	belli]	belli	_	_	_	_	_	linguistic	_	_	_	End=1151.958	_	_	_	0-5(152)
-573-0	PSB125	573	0	[<punto>]	punto	_	_	_	_	_	linguistic	_	_	_	Begin=1150.84|End=1151.893	_	Slow=0-5(0)	_	0-5(152)
+573-0	PSB125	573	0	[<punto>]	punto	_	_	_	_	_	linguistic	_	_	_	Begin=1150.84|End=1151.893	_	Slow=0-5	_	0-5(152)
 574-0	PSB125	574	0	punto	punto	_	_	_	_	_	linguistic	_	_	_	Begin=1152.33	_	_	_	_
 574-1	PSB125	574	1	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 574-2	PSB125	574	2	s~	s~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
@@ -4163,7 +4163,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 828-10	PSB126	828	10	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 828-11	PSB126	828	11	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 828-12	PSB126	828	12	sposati	sposati	_	_	_	_	_	linguistic	_	_	_	End=1691.383	_	_	_	_
-829-0	PSB125	829	0	<vabbè>	vabbè	_	_	_	_	_	linguistic	_	_	_	Begin=1696.311|End=1697.782	_	Slow=0-5(0)	_	_
+829-0	PSB125	829	0	<vabbè>	vabbè	_	_	_	_	_	linguistic	_	_	_	Begin=1696.311|End=1697.782	_	Slow=0-5	_	_
 830-0	PSB126	830	0	a:h	ah	_	_	_	_	_	linguistic	_	_	_	Begin=1700.178	0x1	_	_	_
 830-1	PSB126	830	1	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 830-2	PSB126	830	2	dobbiamo	dobbiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

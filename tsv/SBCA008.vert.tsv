@@ -10,9 +10,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 2-5	PSB140	2	5	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 2-6	PSB140	2	6	zucchine	zucchine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 2-7	PSB140	2	7	ripiene	ripiene	_	_	_	_	_	linguistic	_	_	_	End=7.877	_	_	_	_
-3-0	PSB141	3	0	>cosa	cosa	_	_	_	_	_	linguistic	_	_	_	Begin=11.408	_	Fast=0-4(0)	_	_
-3-1	PSB141	3	1	devo	devo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-3-2	PSB141	3	2	fare<	fare	_	_	_	_	_	linguistic	_	_	_	End=12.112	_	Fast=0-4(0)	_	_
+3-0	PSB141	3	0	>cosa	cosa	_	_	_	_	_	linguistic	_	_	_	Begin=11.408	_	Fast=0-4	_	_
+3-1	PSB141	3	1	devo	devo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+3-2	PSB141	3	2	fare<	fare	_	_	_	_	_	linguistic	_	_	_	End=12.112	_	Fast=0-4	_	_
 4-0	PSB140	4	0	mi	mi	_	_	_	_	_	linguistic	_	_	_	Begin=12.112	_	_	_	_
 4-1	PSB140	4	1	devi	devi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 4-2	PSB140	4	2	dare	dare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1242,8 +1242,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 335-4	PSB140	335	4	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 335-5	PSB140	335	5	quattro	quattro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 335-6	PSB140	335	6	parti	parti	_	_	_	_	_	linguistic	_	_	_	End=811.979	_	_	_	_
-336-0	PSB141	336	0	>va	va	_	_	_	_	_	linguistic	_	_	_	Begin=812.783	_	Fast=0-2(0)	_	_
-336-1	PSB141	336	1	bene<	bene	_	_	_	_	_	linguistic	_	_	_	End=813.216	_	Fast=0-4(0)	_	_
+336-0	PSB141	336	0	>va	va	_	_	_	_	_	linguistic	_	_	_	Begin=812.783	_	Fast=0-2	_	_
+336-1	PSB141	336	1	bene<	bene	_	_	_	_	_	linguistic	_	_	_	End=813.216	_	Fast=0-4	_	_
 337-0	PSB140	337	0	quattro	quattro	_	_	_	_	_	linguistic	_	_	_	Begin=813.216	_	_	_	_
 337-1	PSB140	337	1	parti	parti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 337-2	PSB140	337	2	uno	uno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1417,7 +1417,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 382-6	PSB140	382	6	po'	po'	_	_	_	_	_	linguistic	_	_	_	End=898.392	_	_	_	_
 383-0	PSB141	383	0	[mentre	mentre	_	_	_	_	_	linguistic	_	_	_	Begin=897.021	_	_	_	0-6(114)
 383-1	PSB141	383	1	tocchi]	tocchi	_	_	_	_	_	linguistic	_	_	_	End=898.015	_	_	_	0-6(114)
-384-0	PSB140	384	0	>adesso<	adesso	_	_	_	_	_	linguistic	_	_	_	Begin=898.598	_	Fast=0-6(0)	_	_
+384-0	PSB140	384	0	>adesso<	adesso	_	_	_	_	_	linguistic	_	_	_	Begin=898.598	_	Fast=0-6	_	_
 384-1	PSB140	384	1	comincia	comincia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 384-2	PSB140	384	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 384-3	PSB140	384	3	mettere	mettere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2477,7 +2477,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 649-9	PSB141	649	9	forte	forte	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 649-10	PSB141	649	10	[è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(42)
 649-11	PSB141	649	11	abituata]	abituata	_	_	_	_	_	linguistic	_	_	_	End=1482.598	_	_	_	0-8(42)
-650-0	PSB140	650	0	[<brucio>]	brucio	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=1481.402	_	Slow=0-6(0)	_	0-6(42)
+650-0	PSB140	650	0	[<brucio>]	brucio	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=1481.402	_	Slow=0-6	_	0-6(42)
 650-1	PSB140	650	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 650-2	PSB140	650	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 650-3	PSB140	650	3	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2510,7 +2510,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 655-1	PSB140	655	1	così	così	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 655-2	PSB140	655	2	vuol	vuol	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 655-3	PSB140	655	3	dire	dire	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-655-4	PSB140	655	4	<rosolarle>	rosolarle	_	_	_	_	_	linguistic	_	_	_	End=1500.598	_	Slow=0-9(0)	_	_
+655-4	PSB140	655	4	<rosolarle>	rosolarle	_	_	_	_	_	linguistic	_	_	_	End=1500.598	_	Slow=0-9	_	_
 656-0	PSB141	656	0	ok[ay]	okay	_	_	_	_	_	linguistic	_	_	_	Begin=1500.598|End=1501.239	_	_	_	2-4(48)
 657-0	PSB140	657	0	[xx]	xx	_	_	_	_	_	unknown	_	_	Syllables=2	Begin=1500.804	_	_	_	0-2(48)
 657-1	PSB140	657	1	eh?	eh	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=1502.0	_	_	_	_
@@ -2548,7 +2548,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 665-4	PSB140	665	4	pizzette	pizzette	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 665-5	PSB140	665	5	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 665-6	PSB140	665	6	intanto	intanto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-665-7	PSB140	665	7	<rosolo>	rosolo	_	_	_	_	_	linguistic	_	_	_	End=1515.629	_	Slow=0-6(0)	_	_
+665-7	PSB140	665	7	<rosolo>	rosolo	_	_	_	_	_	linguistic	_	_	_	End=1515.629	_	Slow=0-6	_	_
 666-0	PSB141	666	0	rosolo	rosolo	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=1515.629	_	_	_	_
 666-1	PSB141	666	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 666-2	PSB141	666	2	faccio	faccio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

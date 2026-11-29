@@ -7001,11 +7001,11 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1386-1	PSB083	1386	1	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 1386-2	PSB083	1386	2	chiamata	chiamata	_	_	_	_	_	linguistic	_	_	_	End=2930.28	_	_	_	_
 1387-0	PSB084	1387	0	m:h	mh	_	_	_	_	_	linguistic	_	_	_	Begin=2931.5|End=2932.13	0x1	_	_	_
-1388-0	PSB083	1388	0	>mi	mi	_	_	_	_	_	linguistic	_	_	_	Begin=2935.74	_	Fast=0-2(0)	_	_
-1388-1	PSB083	1388	1	fa	fa	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-1388-2	PSB083	1388	2	mal	mal	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
-1388-3	PSB083	1388	3	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-1388-4	PSB083	1388	4	testa<	testa	_	_	_	_	_	linguistic	_	_	_	End=2936.63	_	Fast=0-5(0)	_	_
+1388-0	PSB083	1388	0	>mi	mi	_	_	_	_	_	linguistic	_	_	_	Begin=2935.74	_	Fast=0-2	_	_
+1388-1	PSB083	1388	1	fa	fa	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+1388-2	PSB083	1388	2	mal	mal	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
+1388-3	PSB083	1388	3	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+1388-4	PSB083	1388	4	testa<	testa	_	_	_	_	_	linguistic	_	_	_	End=2936.63	_	Fast=0-5	_	_
 1389-0	PSB084	1389	0	prendi	prendi	_	_	_	_	_	linguistic	_	_	_	Begin=2937.51	_	_	_	_
 1389-1	PSB084	1389	1	qualcosa	qualcosa	_	_	_	_	_	linguistic	_	_	_	End=2938.57	_	_	_	_
 1390-0	PSB083	1390	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=2938.59	_	_	_	_

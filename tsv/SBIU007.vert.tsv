@@ -125,9 +125,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 36-0	PSB031	36	0	in	in	_	_	_	_	_	linguistic	_	_	_	Begin=75.545	_	_	_	_
 36-1	PSB031	36	1	centro:	centro	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
 36-2	PSB031	36	2	m:h	mh	_	_	_	_	_	linguistic	_	_	_	End=77.587	0x1	_	_	_
-37-0	PSB031	37	0	#_ >not	not	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=77.987	_	_	_	_
-37-1	PSB031	37	1	too	too	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	_	_	_
-37-2	PSB031	37	2	much<((ride))	muchride	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=79.0	_	_	_	_
+37-0	PSB031	37	0	#_ >not	not	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	Begin=77.987	_	Fast=0-3	_	_
+37-1	PSB031	37	1	too	too	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	_	_	Fast=0-3	_	_
+37-2	PSB031	37	2	much<((ride))	muchride	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Other|Language=NO_ISO_CODE	_	End=79.0	_	Fast=0-4	_	_
 39-0	PSB005	39	0	mhmh	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=78.68	_	_	_	_
 39-1	PSB005	39	1	infatti	infatti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 39-2	PSB005	39	2	sì	sì	_	_	_	_	_	linguistic	_	_	_	End=79.987	_	_	_	_
