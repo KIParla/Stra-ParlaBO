@@ -1559,7 +1559,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 314-0	PSB005	314	0	oka[y].	okay	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=692.2|End=692.55	_	_	_	3-4(45)
 315-0	PSB064	315	0	[ge]stiscono.	gestiscono	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=692.46|End=693.13	_	_	_	0-2(45)
 316-0	PSB005	316	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=693.3	_	_	_	_
-316-1	PSB005	316	1	>sono<	sono	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-4(0)	_	_
+316-1	PSB005	316	1	>sono<	sono	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-4	_	_
 316-2	PSB005	316	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 316-3	PSB005	316	3	aperte?	aperte	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=694.7	_	_	_	_
 317-0	PSB064	317	0	so[no	sono	_	_	_	_	_	linguistic	_	_	_	Begin=695.35	_	_	_	2-4(46)
@@ -2023,10 +2023,10 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 412-5	PSB064	412	5	arabo.	arabo	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=855.66	_	_	_	_
 413-0	PSB005	413	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=855.78	_	_	_	_
 413-1	PSB005	413	1	sì.	sì	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=856.44	_	_	_	_
-414-0	PSB005	414	0	>sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=856.72	_	Fast=0-2(0)	_	_
-414-1	PSB005	414	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-414-2	PSB005	414	2	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-414-3	PSB005	414	3	sì<.	sì	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=857.58	_	Fast=0-2(0)	_	_
+414-0	PSB005	414	0	>sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=856.72	_	Fast=0-2	_	_
+414-1	PSB005	414	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+414-2	PSB005	414	2	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+414-3	PSB005	414	3	sì<.	sì	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=857.58	_	Fast=0-2	_	_
 415-0	PSB063	415	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=858.41	_	_	_	_
 415-1	PSB063	415	1	stai	stai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 415-2	PSB063	415	2	poco	poco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2117,7 +2117,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 429-1	PSB064	429	1	parlato	parlato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 429-2	PSB064	429	2	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 429-3	PSB064	429	3	iniziato	iniziato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-429-4	PSB064	429	4	>parlare<	parlare	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
+429-4	PSB064	429	4	>parlare<	parlare	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
 429-5	PSB064	429	5	solo	solo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 429-6	PSB064	429	6	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 429-7	PSB064	429	7	l:-	l-	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	0x1	_	_	_

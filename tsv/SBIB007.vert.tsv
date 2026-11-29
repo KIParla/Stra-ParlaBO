@@ -1,5 +1,5 @@
 token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label	code_variation	jefferson_feats	align	prolongations	pace	guesses	overlaps
-0-0	PSB005	0	0	>okay<	okay	_	_	_	_	_	linguistic	_	_	_	Begin=0.65	_	Fast=0-4(0)	_	_
+0-0	PSB005	0	0	>okay<	okay	_	_	_	_	_	linguistic	_	_	_	Begin=0.65	_	Fast=0-4	_	_
 0-1	PSB005	0	1	ma	ma	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 0-2	PSB005	0	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 0-3	PSB005	0	3	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3085,8 +3085,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 745-3	PSB056	745	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 745-4	PSB056	745	4	spiegato	spiegato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 745-5	PSB056	745	5	qualcuno?	qualcuno	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=1319.446	_	_	_	_
-746-0	PSB005	746	0	[>mi	mi	_	_	_	_	_	linguistic	_	_	_	Begin=1319.48	_	Fast=0-2(0)	_	0-2(207)
-746-1	PSB005	746	1	ha<]	ha	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-2(0)	_	0-2(207)
+746-0	PSB005	746	0	[>mi	mi	_	_	_	_	_	linguistic	_	_	_	Begin=1319.48	_	Fast=0-2	_	0-2(207)
+746-1	PSB005	746	1	ha<]	ha	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-2	_	0-2(207)
 746-2	PSB005	746	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 746-3	PSB005	746	3	qualcuno	qualcuno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 746-4	PSB005	746	4	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4132,9 +4132,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 1002-1	PSB056	1002	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(290)
 1002-2	PSB056	1002	2	po]co	poco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(290)
 1002-3	PSB056	1002	3	india	india	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-1002-4	PSB056	1002	4	<mo:l[to]	molto	_	_	_	_	_	linguistic	_	_	_	_	1x1	Slow=0-5(0)	_	3-5(291)
-1002-5	PSB056	1002	5	india	india	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-5(0)	_	_
-1002-6	PSB056	1002	6	mo:l[to>]	molto	_	_	_	_	_	linguistic	_	_	_	End=1736.53	1x1	Slow=0-5(0)	_	3-5(292)
+1002-4	PSB056	1002	4	<mo:l[to]	molto	_	_	_	_	_	linguistic	_	_	_	_	1x1	Slow=0-5	_	3-5(291)
+1002-5	PSB056	1002	5	india	india	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-5	_	_
+1002-6	PSB056	1002	6	mo:l[to>]	molto	_	_	_	_	_	linguistic	_	_	_	End=1736.53	1x1	Slow=0-5	_	3-5(292)
 1003-0	PSB005	1003	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1734.59|End=1734.901	_	_	_	0-2(291)
 1004-0	PSB005	1004	0	[eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1736.07	_	_	_	0-2(292)
 1004-1	PSB005	1004	1	sì]	sì	_	_	_	_	_	linguistic	_	_	_	End=1736.456	_	_	_	0-2(292)

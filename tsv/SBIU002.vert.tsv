@@ -331,7 +331,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 47-0	PSB005	47	0	[mhmh]	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=114.973|End=115.394	_	_	_	0-4(15)
 48-0	PSB005	48	0	okay	okay	_	_	_	_	_	linguistic	_	_	_	Begin=116.382	_	_	_	_
 48-1	PSB005	48	1	o[kay]	okay	_	_	_	_	_	linguistic	_	_	_	End=117.211	_	_	_	1-4(16)
-49-0	PSB010	49	0	[<in]vece>	invece	_	_	_	_	_	linguistic	_	_	_	Begin=116.974	_	Slow=0-6(0)	_	0-2(16)
+49-0	PSB010	49	0	[<in]vece>	invece	_	_	_	_	_	linguistic	_	_	_	Begin=116.974	_	Slow=0-6	_	0-2(16)
 49-1	PSB010	49	1	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 49-2	PSB010	49	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 49-3	PSB010	49	3	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -342,12 +342,12 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 49-8	PSB010	49	8	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 49-9	PSB010	49	9	nella	nella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 49-10	PSB010	49	10	moda,	moda	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=122.658	_	_	_	_
-50-0	PSB010	50	0	>e	e	_	_	_	_	_	linguistic	_	_	_	Begin=123.039	_	Fast=0-1(0)	_	_
-50-1	PSB010	50	1	faccio	faccio	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
-50-2	PSB010	50	2	mode~	mode~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	Fast=0-5(0)	_	_
-50-3	PSB010	50	3	facevo	facevo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
-50-4	PSB010	50	4	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-50-5	PSB010	50	5	modellista<	modellista	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-10(0)	_	_
+50-0	PSB010	50	0	>e	e	_	_	_	_	_	linguistic	_	_	_	Begin=123.039	_	Fast=0-1	_	_
+50-1	PSB010	50	1	faccio	faccio	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
+50-2	PSB010	50	2	mode~	mode~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	Fast=0-5	_	_
+50-3	PSB010	50	3	facevo	facevo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
+50-4	PSB010	50	4	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+50-5	PSB010	50	5	modellista<	modellista	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-10	_	_
 50-6	PSB010	50	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 50-7	PSB010	50	7	poi	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 50-8	PSB010	50	8	dopo	dopo	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
@@ -451,7 +451,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 59-7	PSB010	59	7	posso	posso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 59-8	PSB010	59	8	fare	fare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 59-9	PSB010	59	9	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-59-10	PSB010	59	10	>le<	le	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
+59-10	PSB010	59	10	>le<	le	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
 59-11	PSB010	59	11	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 59-12	PSB010	59	12	persone	persone	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 59-13	PSB010	59	13	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2252,7 +2252,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 251-9	PSB010	251	9	rami	rami	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 251-10	PSB010	251	10	tutto	tutto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 251-11	PSB010	251	11	quanto	quanto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-251-12	PSB010	251	12	<pagando>	pagando	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Slow=0-7(0)	_	_
+251-12	PSB010	251	12	<pagando>	pagando	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Slow=0-7	_	_
 251-13	PSB010	251	13	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 251-14	PSB010	251	14	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 251-15	PSB010	251	15	spese	spese	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7629,8 +7629,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 758-10	PSB010	758	10	capivo	capivo	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 758-11	PSB010	758	11	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 758-12	PSB010	758	12	rumeno	rumeno	_	_	_	_	_	linguistic	_	_	_	End=2873.034	_	_	_	_
-759-0	PSB005	759	0	<mhmh	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=2873.288	_	Slow=0-4(0)	_	_
-759-1	PSB005	759	1	perché>?	perché	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=2874.678	_	Slow=0-6(0)	_	_
+759-0	PSB005	759	0	<mhmh	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=2873.288	_	Slow=0-4	_	_
+759-1	PSB005	759	1	perché>?	perché	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=2874.678	_	Slow=0-6	_	_
 760-0	PSB005	760	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=2875.221	_	_	_	_
 760-1	PSB005	760	1	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 760-2	PSB005	760	2	vuoi	vuoi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

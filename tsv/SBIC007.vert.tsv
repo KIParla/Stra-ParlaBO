@@ -951,7 +951,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 237-1	PSB033	237	1	stato]	stato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(71)
 237-2	PSB033	237	2	al	al	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 237-3	PSB033	237	3	sud	sud	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-237-4	PSB033	237	4	>anche<?	anche	_	_	_	_	_	linguistic	_	_	Intonation=Rising	_	_	Fast=0-5(0)	_	_
+237-4	PSB033	237	4	>anche<?	anche	_	_	_	_	_	linguistic	_	_	Intonation=Rising	_	_	Fast=0-5	_	_
 237-5	PSB033	237	5	ehm:	ehm	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
 237-6	PSB033	237	6	anche?	anche	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=342.506	_	_	_	_
 238-0	PSB033	238	0	[sud]	sud	_	_	_	_	_	linguistic	_	_	_	Begin=342.767	_	_	_	0-3(72)
@@ -1562,8 +1562,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 391-3	PSB035	391	3	tempo	tempo	_	_	_	_	_	linguistic	_	_	_	End=568.693	_	_	_	_
 392-0	PSB033	392	0	ok[ay]	okay	_	_	_	_	_	linguistic	_	_	_	Begin=568.707|End=569.243	_	_	_	2-4(130)
 393-0	PSB014	393	0	[okay]ay	okayay	_	_	_	_	_	linguistic	_	_	_	Begin=569.093|End=569.407	_	_	_	0-4(130)
-394-0	PSB033	394	0	>per	per	_	_	_	_	_	linguistic	_	_	_	Begin=569.414	_	Fast=0-3(0)	_	_
-394-1	PSB033	394	1	esempio<	esempio	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
+394-0	PSB033	394	0	>per	per	_	_	_	_	_	linguistic	_	_	_	Begin=569.414	_	Fast=0-3	_	_
+394-1	PSB033	394	1	esempio<	esempio	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
 394-2	PSB033	394	2	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 394-3	PSB033	394	3	italia	italia	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 394-4	PSB033	394	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -1602,7 +1602,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 402-3	PSB035	402	3	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 402-4	PSB035	402	4	noi	noi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 402-5	PSB035	402	5	età:	età	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
-402-6	PSB035	402	6	>perché<	perché	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
+402-6	PSB035	402	6	>perché<	perché	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	_
 402-7	PSB035	402	7	prima	prima	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 402-8	PSB035	402	8	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 402-9	PSB035	402	9	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	_	_	_	_	_
@@ -1862,9 +1862,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 461-1	PSB033	461	1	oppure	oppure	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(161)
 461-2	PSB033	461	2	soldi]	soldi	_	_	_	_	_	linguistic	_	_	_	End=683.9	_	_	_	0-5(161)
 462-0	PSB033	462	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	Begin=684.64|End=685.01	_	_	_	0-2(162)
-463-0	PSB033	463	0	>[per]	per	_	_	_	_	_	linguistic	_	_	_	Begin=685.607	_	Fast=0-3(0)	_	0-3(163)
-463-1	PSB033	463	1	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-1(0)	_	_
-463-2	PSB033	463	2	bambini<	bambini	_	_	_	_	_	linguistic	_	_	_	End=686.293	_	Fast=0-7(0)	_	_
+463-0	PSB033	463	0	>[per]	per	_	_	_	_	_	linguistic	_	_	_	Begin=685.607	_	Fast=0-3	_	0-3(163)
+463-1	PSB033	463	1	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-1	_	_
+463-2	PSB033	463	2	bambini<	bambini	_	_	_	_	_	linguistic	_	_	_	End=686.293	_	Fast=0-7	_	_
 464-0	PSB035	464	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=686.443	_	_	_	_
 464-1	PSB035	464	1	devi	devi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 464-2	PSB035	464	2	dare:	dare	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
@@ -1893,9 +1893,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 472-0	PSB035	472	0	[a	a	_	_	_	_	_	linguistic	_	_	_	Begin=700.693	_	_	_	0-1(167)
 472-1	PSB035	472	1	casa	casa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(167)
 472-2	PSB035	472	2	quando]	quando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(167)
-472-3	PSB035	472	3	>parlare	parlare	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
-472-4	PSB035	472	4	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-472-5	PSB035	472	5	casa<	casa	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+472-3	PSB035	472	3	>parlare	parlare	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
+472-4	PSB035	472	4	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+472-5	PSB035	472	5	casa<	casa	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
 472-6	PSB035	472	6	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 472-7	PSB035	472	7	quasi	quasi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 472-8	PSB035	472	8	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2028,9 +2028,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 495-2	PSB035	495	2	vai	vai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 495-3	PSB035	495	3	scuola	scuola	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 495-4	PSB035	495	4	vai	vai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-495-5	PSB035	495	5	(>sola	sola	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	0-4(0)	_
-495-6	PSB035	495	6	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	0-3(0)	_
-495-7	PSB035	495	7	volta<)xx	voltaxx	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	0-5(0)	_
+495-5	PSB035	495	5	(>sola	sola	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	0-4(0)	_
+495-6	PSB035	495	6	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	0-3(0)	_
+495-7	PSB035	495	7	volta<)xx	voltaxx	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5	0-5(0)	_
 495-8	PSB035	495	8	fatto	fatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 495-9	PSB035	495	9	[l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(177)
 495-10	PSB035	495	10	esame]	esame	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	0-5(177)
@@ -2185,7 +2185,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 534-0	PSB033	534	0	okay	okay	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=805.657	_	_	_	_
 534-1	PSB033	534	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 534-2	PSB033	534	2	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-534-3	PSB033	534	3	>hai<	hai	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
+534-3	PSB033	534	3	>hai<	hai	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
 534-4	PSB033	534	4	fatto	fatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 534-5	PSB033	534	5	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 534-6	PSB033	534	6	[cuoco]	cuoco	_	_	_	_	_	linguistic	_	_	_	End=807.122	_	_	_	0-5(191)
@@ -2267,7 +2267,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 548-6	PSB035	548	6	documento	documento	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 548-7	PSB035	548	7	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 548-8	PSB035	548	8	permesso	permesso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-548-9	PSB035	548	9	>soggiorno<	soggiorno	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-9(0)	_	_
+548-9	PSB035	548	9	>soggiorno<	soggiorno	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-9	_	_
 548-10	PSB035	548	10	[venuto]	venuto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(197)
 548-11	PSB035	548	11	qui	qui	_	_	_	_	_	linguistic	_	_	_	End=834.643	_	_	_	_
 549-0	PSB033	549	0	°[tutto	tutto	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=830.05	_	_	_	0-5(196)
@@ -2289,7 +2289,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 554-2	PSB035	554	2	piace°pia~°	piacepia~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes|Volume=Low	_	_	_	_	_
 554-3	PSB035	554	3	[italia]	italia	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	0-6(266)
 554-4	PSB035	554	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-554-5	PSB035	554	5	>per-<	per-	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	Fast=0-4(0)	_	_
+554-5	PSB035	554	5	>per-<	per-	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	Fast=0-4	_	_
 554-6	PSB035	554	6	là	là	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 554-7	PSB035	554	7	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 554-8	PSB035	554	8	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_

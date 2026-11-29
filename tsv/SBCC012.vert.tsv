@@ -1,11 +1,11 @@
 token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label	code_variation	jefferson_feats	align	prolongations	pace	guesses	overlaps
 0-0	PSB137	0	0	°meglio°	meglio	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=5.34|End=5.96	_	_	_	_
-1-0	PSB136	1	0	>allora	allora	_	_	_	_	_	linguistic	_	_	_	Begin=10.2	_	Fast=0-6(0)	_	_
-1-1	PSB136	1	1	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-1-2	PSB136	1	2	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-1-3	PSB136	1	3	stavo	stavo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
-1-4	PSB136	1	4	dicendo	dicendo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
-1-5	PSB136	1	5	prima<,	prima	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=11.678	_	Fast=0-5(0)	_	_
+1-0	PSB136	1	0	>allora	allora	_	_	_	_	_	linguistic	_	_	_	Begin=10.2	_	Fast=0-6	_	_
+1-1	PSB136	1	1	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	_
+1-2	PSB136	1	2	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+1-3	PSB136	1	3	stavo	stavo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5	_	_
+1-4	PSB136	1	4	dicendo	dicendo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
+1-5	PSB136	1	5	prima<,	prima	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=11.678	_	Fast=0-5	_	_
 2-0	PSB136	2	0	io	io	_	_	_	_	_	linguistic	_	_	_	Begin=12.248	_	_	_	_
 2-1	PSB136	2	1	finora	finora	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 2-2	PSB136	2	2	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -305,7 +305,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 48-2	PSB137	48	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 48-3	PSB137	48	3	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 48-4	PSB137	48	4	evoluzione	evoluzione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-48-5	PSB137	48	5	>diciamo<	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
+48-5	PSB137	48	5	>diciamo<	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7	_	_
 48-6	PSB137	48	6	della	della	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 48-7	PSB137	48	7	storia	storia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 48-8	PSB137	48	8	d'	d'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -876,7 +876,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 121-1	PSB137	121	1	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 121-2	PSB137	121	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 121-3	PSB137	121	3	troppo	troppo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-121-4	PSB137	121	4	<romantica>	romantica	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-9(0)	_	_
+121-4	PSB137	121	4	<romantica>	romantica	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-9	_	_
 121-5	PSB137	121	5	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 121-6	PSB137	121	6	poi	poi	_	_	_	_	_	linguistic	_	_	_	End=300.59	_	_	_	_
 122-0	PSB137	122	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=300.9	_	_	_	_
@@ -4469,8 +4469,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 610-6	PSB137	610	6	abbonamento	abbonamento	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 610-7	PSB137	610	7	annuale	annuale	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 610-8	PSB137	610	8	paghiamo:	paghiamo	_	_	_	_	_	linguistic	_	_	_	_	7x1	_	_	_
-610-9	PSB137	610	9	<cento:cinquanta	centocinquanta	_	_	_	_	_	linguistic	_	_	_	_	4x1	Slow=0-14(0)	_	_
-610-10	PSB137	610	10	euro>	euro	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-4(0)	_	_
+610-9	PSB137	610	9	<cento:cinquanta	centocinquanta	_	_	_	_	_	linguistic	_	_	_	_	4x1	Slow=0-14	_	_
+610-10	PSB137	610	10	euro>	euro	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-4	_	_
 610-11	PSB137	610	11	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 610-12	PSB137	610	12	o	o	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 610-13	PSB137	610	13	meno?	meno	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=1580.34	_	_	_	_

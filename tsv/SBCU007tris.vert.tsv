@@ -211,7 +211,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 50-21	PSB005	50	21	sola	sola	_	_	_	_	_	linguistic	_	_	_	End=80.859	_	_	_	_
 51-0	PSB086	51	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=80.859|End=81.33500000000001	_	_	_	_
 52-0	PSB005	52	0	praticamente	praticamente	_	_	_	_	_	linguistic	_	_	_	Begin=81.33500000000001|End=82.39	_	_	_	_
-53-0	PSB129	53	0	°>mangiato<°	mangiato	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=82.32	_	Fast=0-8(0)	_	_
+53-0	PSB129	53	0	°>mangiato<°	mangiato	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=82.32	_	Fast=0-8	_	_
 53-1	PSB129	53	1	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 53-2	PSB129	53	2	fetta	fetta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 53-3	PSB129	53	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2255,8 +2255,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 548-4	PSB129	548	4	mangiare	mangiare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 548-5	PSB129	548	5	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 548-6	PSB129	548	6	difficile	difficile	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-548-7	PSB129	548	7	>non	non	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
-548-8	PSB129	548	8	so<	so	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
+548-7	PSB129	548	7	>non	non	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
+548-8	PSB129	548	8	so<	so	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
 548-9	PSB129	548	9	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 548-10	PSB129	548	10	vuole	vuole	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 548-11	PSB129	548	11	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3114,8 +3114,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 701-11	PSB036	701	11	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 701-12	PSB036	701	12	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 701-13	PSB036	701	13	polenta	polenta	_	_	_	_	_	linguistic	_	_	_	End=957.449	_	_	_	_
-702-0	PSB036	702	0	>molto	molto	_	_	_	_	_	linguistic	_	_	_	Begin=957.713	_	Fast=0-5(0)	_	_
-702-1	PSB036	702	1	buono<	buono	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
+702-0	PSB036	702	0	>molto	molto	_	_	_	_	_	linguistic	_	_	_	Begin=957.713	_	Fast=0-5	_	_
+702-1	PSB036	702	1	buono<	buono	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5	_	_
 702-2	PSB036	702	2	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 702-3	PSB036	702	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 702-4	PSB036	702	4	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3171,8 +3171,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 708-6	PSB086	708	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(278)
 708-7	PSB086	708	7	pizzoccheri]	pizzoccheri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-11(278)
 708-8	PSB086	708	8	[quelli]	quelli	_	_	_	_	_	linguistic	_	_	_	End=971.253	_	_	_	0-6(415)
-709-0	PSB128	709	0	[>che	che	_	_	_	_	_	linguistic	_	_	_	Begin=969.937	_	Fast=0-3(0)	_	0-3(415)
-709-1	PSB128	709	1	cosa?<]	cosa	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=970.591	_	Fast=0-4(0)	_	0-4(415)
+709-0	PSB128	709	0	[>che	che	_	_	_	_	_	linguistic	_	_	_	Begin=969.937	_	Fast=0-3	_	0-3(415)
+709-1	PSB128	709	1	cosa?<]	cosa	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=970.591	_	Fast=0-4	_	0-4(415)
 710-0	PSB036	710	0	[sono:]	sono	_	_	_	_	_	linguistic	_	_	_	Begin=970.519	3x1	_	_	0-4(415)
 710-1	PSB036	710	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 710-2	PSB036	710	2	della	della	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4041,7 +4041,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 856-7	PSB036	856	7	biete	biete	_	_	_	_	_	linguistic	_	_	_	End=1207.77	_	_	_	_
 857-0	PSB036	857	0	erbe	erbe	_	_	_	_	_	linguistic	_	_	_	Begin=1207.947	_	_	_	_
 857-1	PSB036	857	1	bianche:	bianche	_	_	_	_	_	linguistic	_	_	_	_	6x1	_	_	_
-857-2	PSB036	857	2	>così<	così	_	_	_	_	_	linguistic	_	_	_	End=1209.428	_	Fast=0-4(0)	_	_
+857-2	PSB036	857	2	>così<	così	_	_	_	_	_	linguistic	_	_	_	End=1209.428	_	Fast=0-4	_	_
 858-0	PSB036	858	0	e::hm	ehm	_	_	_	_	_	linguistic	_	_	_	Begin=1209.819	0x2	_	_	_
 858-1	PSB036	858	1	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 858-2	PSB036	858	2	poi	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

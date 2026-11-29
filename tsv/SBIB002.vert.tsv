@@ -1877,9 +1877,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 467-0	PSB005	467	0	o	o	_	_	_	_	_	linguistic	_	_	_	Begin=609.94	_	_	_	_
 467-1	PSB005	467	1	no?	no	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=610.26	_	_	_	_
 468-0	PSB026	468	0	cosa?	cosa	_	_	_	_	_	linguistic	_	_	Intonation=Rising	Begin=611.44|End=611.786	_	_	_	_
-469-0	PSB005	469	0	<pensi	pensi	_	_	_	_	_	linguistic	_	_	_	Begin=612.067	_	Slow=0-5(0)	_	_
-469-1	PSB005	469	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3(0)	_	_
-469-2	PSB005	469	2	verranno>?	verranno	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=613.52	_	Slow=0-8(0)	_	_
+469-0	PSB005	469	0	<pensi	pensi	_	_	_	_	_	linguistic	_	_	_	Begin=612.067	_	Slow=0-5	_	_
+469-1	PSB005	469	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3	_	_
+469-2	PSB005	469	2	verranno>?	verranno	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=613.52	_	Slow=0-8	_	_
 470-0	PSB026	470	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=613.58	_	_	_	_
 470-1	PSB026	470	1	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 470-2	PSB026	470	2	so	so	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1998,7 +1998,7 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 498-4	PSB026	498	4	$capital(o)	capitalo	_	_	_	_	_	linguistic	_	Nonce=Yes	_	_	_	_	8-9(1)	_
 498-5	PSB026	498	5	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 498-6	PSB026	498	6	bologna	bologna	_	_	_	_	_	linguistic	_	_	_	End=651.48	_	_	_	_
-499-0	PSB028	499	0	<ok[ay>]	okay	_	_	_	_	_	linguistic	_	_	_	Begin=651.76|End=652.2	_	Slow=0-4(0)	_	2-4(172)
+499-0	PSB028	499	0	<ok[ay>]	okay	_	_	_	_	_	linguistic	_	_	_	Begin=651.76|End=652.2	_	Slow=0-4	_	2-4(172)
 500-0	PSB005	500	0	[sì:]?	sì	_	_	_	_	_	linguistic	_	_	Intonation=Rising	Begin=652.039	1x1	_	_	0-2(172)
 500-1	PSB005	500	1	sei	sei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 500-2	PSB005	500	2	sicuro?	sicuro	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=653.033	_	_	_	_
@@ -2118,8 +2118,8 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 538-0	PSB028	538	0	[okay]	okay	_	_	_	_	_	linguistic	_	_	_	Begin=690.05	_	_	_	0-4(184)
 538-1	PSB028	538	1	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 538-2	PSB028	538	2	insieme	insieme	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-538-3	PSB028	538	3	>beh	beh	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
-538-4	PSB028	538	4	al[meno]<	almeno	_	_	_	_	_	linguistic	_	_	_	End=691.81	_	Fast=0-6(0)	_	2-6(185)
+538-3	PSB028	538	3	>beh	beh	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3	_	_
+538-4	PSB028	538	4	al[meno]<	almeno	_	_	_	_	_	linguistic	_	_	_	End=691.81	_	Fast=0-6	_	2-6(185)
 539-0	PSB026	539	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	Begin=691.43	_	_	_	0-2(185)
 539-1	PSB026	539	1	bene	bene	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 539-2	PSB026	539	2	però	però	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2254,9 +2254,9 @@ token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label
 570-3	PSB026	570	3	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 570-4	PSB026	570	4	[me]	me	_	_	_	_	_	linguistic	_	_	_	End=736.6	_	_	_	0-2(199)
 571-0	PSB005	571	0	[mh]	mh	_	_	_	_	_	linguistic	_	_	_	Begin=735.99	_	_	_	0-2(199)
-571-1	PSB005	571	1	>sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-571-2	PSB005	571	2	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-571-3	PSB005	571	3	sì<	sì	_	_	_	_	_	linguistic	_	_	_	End=736.79	_	Fast=0-2(0)	_	_
+571-1	PSB005	571	1	>sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+571-2	PSB005	571	2	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2	_	_
+571-3	PSB005	571	3	sì<	sì	_	_	_	_	_	linguistic	_	_	_	End=736.79	_	Fast=0-2	_	_
 572-0	PSB026	572	0	mio	mio	_	_	_	_	_	linguistic	_	_	_	Begin=736.9	_	_	_	_
 572-1	PSB026	572	1	paese	paese	_	_	_	_	_	linguistic	_	_	_	End=737.75	_	_	_	_
 573-0	PSB005	573	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=738.11|End=738.35	_	_	_	_
